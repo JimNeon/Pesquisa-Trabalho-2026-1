@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa Acadêmica: Machine Learning</title>
+    <style>
+        /* Configurações Gerais e Responsividade */
+        * {
+            box-sizing: border-box;
+        }
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            line-height: 1.6; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #121212; 
+            color: #b3b3b3; 
+        }
+        
+        /* Menu de Navegação Fixo no Topo */
+        nav {
+            background-color: #1e1e1e;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #333333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #4da6ff;
+        }
+
+        /* Container Principal Adaptável */
+        .container { 
+            max-width: 850px; 
+            margin: 30px auto; 
+            background: #1e1e1e; 
+            padding: 20px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5); 
+        }
+        
+        /* Ajuste de Padding para telas menores (Celular) */
+        @media (min-width: 600px) {
+            .container {
+                padding: 40px;
+            }
+            nav a {
+                margin: 0 15px;
+            }
+        }
+
+        /* Títulos */
+        h1 { 
+            color: #ffffff; 
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+        .subtitulo { 
+            color: #4da6ff; 
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        h2 { 
+            color: #ffffff; 
+            font-size: 1.5rem;
+            margin-top: 40px;
+            border-left: 4px solid #4da6ff;
+            padding-left: 12px;
+        }
+        
+        hr {
+            border: 0;
+            border-top: 1px solid #333333;
+            margin: 30px 0;
+        }
+        
+        /* Elementos de Lista e Destaques */
+        ul { 
+            padding-left: 20px; 
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        strong {
+            color: #ffffff;
+        }
+        
+        /* Box de Destaque */
+        .card-destaque {
+            background-color: #252525;
+            border: 1px solid #333333;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+        
+        /* Links dos Contatos */
+        .links-grupo a {
+            color: #4da6ff;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .links-grupo a:hover {
+            text-decoration: underline;
+        }
+        .membro-grupo {
+            margin-bottom: 15px;
+            padding-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="trava-seguranca" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #121212; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; padding: 20px;">
+        <h2 style="color: white; margin-bottom: 10px; text-align: center;">Acesso Restrito</h2>
+        <p style="color: #b3b3b3; margin-bottom: 20px; text-align: center; max-width: 400px; font-size: 0.9rem;">Este projeto acadêmico está protegido. Digite a senha para visualizar a pesquisa.</p>
+        <input type="password" id="campo-senha" placeholder="Digite a senha do projeto" style="padding: 12px; border-radius: 4px; border: 1px solid #333; background: #1e1e1e; color: white; margin-bottom: 15px; width: 100%; max-width: 280px; text-align: center; font-size: 1rem;">
+        <button onclick="verificarSenha()" style="padding: 12px 24px; border: none; border-radius: 4px; background: #4da6ff; color: white; cursor: pointer; font-weight: bold; font-size: 1rem; width: 100%; max-width: 280px;">Entrar</button>
+        <p id="erro-senha" style="color: #ff4d4d; margin-top: 15px; display: none; font-weight: bold;">Senha incorreta!</p>
+    </div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#profissao">A Profissão</a>
+        <a href="#tendencias">Tendências</a>
+        <a href="#ods">ODS 9</a>
+        <a href="#dicas">Como Começar</a>
+        <a href="#contatos">Contato</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="inicio">
+            <h1>Especialista em Machine Learning</h1>
+            <p class="subtitulo">Pesquisa de Campo & Tendências de Mercado</p>
+            <p>Olá, Seja Bem Vindo! Sou estudante de Ciências da Computação e estou fazendo uma pesquisa sobre a área de <strong>Machine Learning (Aprendizado de Máquina).</strong> Ela é hoje um dos campos mais vitais e dinâmicos da Tecnologia da Informação e serve como a base para a revolução da Inteligência Artificial, permitindo que computadores analisem dados complexos, identifiquem padrões ocultos e tomem decisões de forma autônoma sem serem explicitamente programados para cada tarefa. Sem essa vertente da computação, os avanços modernos em automação industrial, diagnósticos médicos por IA e sistemas preditivos globais não seriam possíveis.</p>
+        </section>
+
+        <hr>
+
+        <section id="profissao">
+            <h2>Sobre a Profissão</h2>
+            <p><strong>O que faz um profissional dessa área?</strong><br>
+            O especialista em Machine Learning atua na linha de frente do desenvolvimento tecnológico. Ele é responsável por projetar, construir e colocar em ambiente de produção real sistemas de Inteligência Artificial. O seu papel principal é transformar lógica pura e conceitos matemáticos avançados em soluções práticas e funcionais para terceiros, capacitando sistemas digitais a aprenderem com o histórico de dados recolhidos.</p>
+            
+            <p><strong>Onde eles trabalham?</strong><br>
+            A demanda por este perfil técnico é extremamente ampla e engloba grandes players do mercado global:</p>
+            <ul>
+                <li><strong>Setor Financeiro:</strong> Grandes instituições bancárias tradicionais e fintechs de pagamento.</li>
+                <li><strong>Big Techs Globais:</strong> Gigantes de tecnologia como Google e Microsoft.</li>
+                <li><strong>Serviços e Entretenimento:</strong> Plataformas de streaming e transporte como Netflix e Uber.</li>
+                <li><strong>Varejo de Alto Impacto:</strong> Lojas de e-commerce massivas como Mercado Livre e Magazine Luiza.</li>
+                <li><strong>Consultoria Estratégica:</strong> Empresas globais de serviços de TI como a Accenture.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="tendencias">
+            <h2>Dicas e Tendências</h2>
+            <p>O mercado para Machine Learning exige constante atualização. Abaixo estão listadas ferramentas indispensáveis e as expectativas para os próximos anos:</p>
+            
+            <p><strong>Tecnologias, Linguagens e Ferramentas essenciais:</strong></p>
+            <ul>
+                <li><strong>Linguagens mais utilizadas:</strong> Python, R, C++ e CQL.</li>
+                <li><strong>Conceitos Críticos:</strong> Aprendizado Profundo (Deep Learning), Computação em Nuvem, gerenciamento por Containers e engenharia de MLOps.</li>
+                <li><strong>Bibliotecas e Frameworks:</strong> scikit-learn, PyTorch, Pandas, Git, MLflow e Jupyter Notebook.</li>
+            </ul>
+
+            <p><strong>Certificações e Qualificações mais Valorizadas:</strong><br>
+            Para se destacar profissionalmente, as principais credenciais exigidas pelo mercado são os certificados voltados para Nuvem (Cloud) e gerenciamento de grandes volumes de dados (Big Data), destacando-se: <strong>AWS, Google Cloud, Azure Data, Databricks</strong> e a certificação oficial da biblioteca <strong>TensorFlow</strong>. Além disso, manter um portfólio prático com códigos completos no GitHub é considerado um diferencial obrigatório.</p>
+
+            <div class="card-destaque">
+                <p style="margin: 0;"><strong>Média Salarial Atual:</strong> A remuneração base é uma das maiores do setor de TI, variando entre <strong>R$ 6.000 e R$ 30.000</strong> de acordo com o nível de senioridade e experiência prévia.</p>
+            </div>
+
+            <p><strong>Perspectivas Futuras:</strong> A projeção para os próximos anos indica uma valorização salarial ainda maior. Os profissionais que garantirem as melhores colocações serão aqueles focados em eficiência de infraestrutura em nuvem, algoritmos estruturados, matemática abstrata aplicada (como Álgebra Linear) e processos automatizados de MLOps.</p>
+            
+            <p><strong>Desafios Atuais da Carreira:</strong> Os obstáculos da área vão além dos códigos. O engenheiro enfrenta problemas práticos no dia a dia para validar a qualidade e tratamento dos dados brutos, mitigar problemas de vieses éticos, prevenir as chamadas alucinações de modelos de IA e gerenciar os altos custos operacionais de servidores potentes.</p>
+        </section>
+
+        <hr>
+
+        <section id="ods">
+            <h2>Como a Área pode Contribuir para os ODS?</h2>
+            <p>A atuação da área de Machine Learning está diretamente ligada ao <strong>Objetivo de Desenvolvimento Sustentável 9 (ODS 9)</strong> da Organização das Nações Unidas, que visa construir infraestruturas resilientes, promover a industrialização inclusiva e fomentar a inovação contínua. Os modelos preditivos servem de motor de eficiência e sustentabilidade por meio de aplicações no mundo real:</p>
+            
+            <ul>
+                <li><strong>Manutenção Preditiva Industrial (Inovação):</strong> Corporações do porte da <strong>General Electric (GE)</strong> empregam algoritmos para monitorar sensores industriais pesados. A IA antecipa com precisão quando peças cruciais apresentarão desgaste, impedindo interrupções drásticas na linha de produção e minimizando o descarte desnecessário de componentes.</li>
+                <li><strong>Otimização de Infraestrutura de Transportes:</strong> Empresas de logística integrada como <strong>Amazon</strong> e <strong>DHL</strong> aplicam Machine Learning na automação de estoques e roteirização inteligente de veículos. O trajeto otimizado diminui radicalmente os índices de emissão de carbono por frotas de entrega.</li>
+                <li><strong>Eficiência Energética Digital:</strong> O <strong>Google</strong> utiliza modelos de aprendizado profundo para regular os complexos sistemas de refrigeração de seus próprios Data Centers. O ajuste inteligente baseado em dados gerou uma economia expressiva de 40% nos gastos energéticos dessas estruturas.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="dicas">
+            <h2>Dicas para Iniciar na Área</h2>
+            <p>Para quem deseja trilhar uma carreira de sucesso como Engenheiro de Machine Learning, o planejamento deve focar em três pilares fundamentais:</p>
+            <ul>
+                <li><strong>Programação e Frameworks:</strong> A linguagem Python é obrigatória para iniciar, acompanhada de frameworks como PyTorch (ideal para iniciantes) e TensorFlow. Linguagens como Rust, C++ e Java entram como diferenciais para sistemas de alta performance, enquanto SQL, R, Scala e Julia dão suporte para o manejo de bancos de dados e cálculos matemáticos complexos.</li>
+                <li><strong>Foco Prático em Modelagem:</strong> Diferente do Cientista de Dados, que atua sob a ótica da ciência e experimentação pura, o Engenheiro de Machine Learning deve focar na entrega comercial, sabendo construir, treinar e avaliar modelos com o objetivo principal de transformá-los em softwares ágeis e otimizados para o usuário final.</li>
+                <li><strong>Fundamentos de Engenharia de Software:</strong> Como os modelos de IA são apenas um pedaço de ecossistemas digitais muito maiores, é indispensável dominar arquitetura e padrões de desenvolvimento. Isso garante a habilidade crítica de acoplar a IA perfeitamente a funções essenciais de qualquer sistema, como segurança, autenticação e gerenciamento de banco de dados.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+    </div>
+
+    <script>
+        function verificarSenha() {
+            var senhaDigitada = document.getElementById("campo-senha").value;
+            
+            // Senha padrão configurada para o projeto
+            if (senhaDigitada === "unig2026") { 
+                document.getElementById("trava-seguranca").style.display = "none";
+            } else {
+                document.getElementById("erro-senha").style.display = "block";
+            }
+        }
+
+        // Permite validar a senha pressionando a tecla 'Enter'
+        document.getElementById("campo-senha").addEventListener("keyup", function(event) {
+            if (event.key === "Enter") {
+                verificarSenha();
+            }
+        });
+    </script>
+</body>
+</html>
