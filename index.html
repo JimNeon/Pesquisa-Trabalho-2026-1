@@ -114,7 +114,6 @@
             color: #4da6ff;
             text-decoration: none;
             display: inline-block;
-            margin-right: 15px;
         }
         .links-grupo a:hover {
             text-decoration: underline;
@@ -126,14 +125,6 @@
     </style>
 </head>
 <body>
-
-    <div id="trava-seguranca" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #121212; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; padding: 20px;">
-        <h2 style="color: white; margin-bottom: 10px; text-align: center;">Acesso Restrito</h2>
-        <p style="color: #b3b3b3; margin-bottom: 20px; text-align: center; max-width: 400px; font-size: 0.9rem;">Este projeto acadêmico está protegido. Digite a senha para visualizar a pesquisa.</p>
-        <input type="password" id="campo-senha" placeholder="Digite a senha do projeto" style="padding: 12px; border-radius: 4px; border: 1px solid #333; background: #1e1e1e; color: white; margin-bottom: 15px; width: 100%; max-width: 280px; text-align: center; font-size: 1rem;">
-        <button onclick="verificarSenha()" style="padding: 12px 24px; border: none; border-radius: 4px; background: #4da6ff; color: white; cursor: pointer; font-weight: bold; font-size: 1rem; width: 100%; max-width: 280px;">Entrar</button>
-        <p id="erro-senha" style="color: #ff4d4d; margin-top: 15px; display: none; font-weight: bold;">Senha incorreta!</p>
-    </div>
 
     <nav>
         <a href="#inicio">Início</a>
@@ -149,7 +140,7 @@
         <section id="inicio">
             <h1>Especialista em Machine Learning</h1>
             <p class="subtitulo">Pesquisa de Campo & Tendências de Mercado</p>
-            <p>Olá, Seja Bem Vindo! Sou estudante de Ciências da Computação e estou fazendo uma pesquisa sobre a área de <strong>Machine Learning (Aprendizado de Máquina).</strong> Ela é hoje um dos campos mais vitais e dinâmicos da Tecnologia da Informação e serve como a base para a revolução da Inteligência Artificial, permitindo que computadores analisem dados complexos, identifiquem padrões ocultos e tomem decisões de forma autônoma sem serem explicitamente programados para cada tarefa. Sem essa vertente da computação, os avanços modernos em automação industrial, diagnósticos médicos por IA e sistemas preditivos globais não seriam possíveis.</p>
+            <p>Olá, Seja Bem Vindo! Sou estudante de Ciências da Computação e estou fazendo uma pesquisa sobre a área de <strong>Machine Learning (Aprendizado de Máquina)</strong> Ela é hoje um dos campos mais vitais e dinâmicos da Tecnologia da Informação e serve como a base para a revolução da Inteligência Artificial, permitindo que computadores analisem dados complexos, identifiquem padrões ocultos e tomem decisões de forma autônoma sem serem explicitamente programados para cada tarefa. Sem essa vertente da computação, os avanços modernos em automação industrial, diagnósticos médicos por IA e sistemas preditivos globais não seriam possíveis.</p>
         </section>
 
         <hr>
@@ -174,7 +165,7 @@
 
         <section id="tendencias">
             <h2>Dicas e Tendências</h2>
-            <p>O mercado para Machine Learning exige constante atualização. Abaixo estão listadas ferramentas indispensáveis e as expectativas para os próximos anos:</p>
+            <p>O mercado para Machine Learning exige constante atualização. Abaixo listamos as ferramentas indispensáveis e as expectativas para os próximos anos:</p>
             
             <p><strong>Tecnologias, Linguagens e Ferramentas essenciais:</strong></p>
             <ul>
@@ -202,7 +193,7 @@
             <p>A atuação da área de Machine Learning está diretamente ligada ao <strong>Objetivo de Desenvolvimento Sustentável 9 (ODS 9)</strong> da Organização das Nações Unidas, que visa construir infraestruturas resilientes, promover a industrialização inclusiva e fomentar a inovação contínua. Os modelos preditivos servem de motor de eficiência e sustentabilidade por meio de aplicações no mundo real:</p>
             
             <ul>
-                <li><strong>Manutenção Preditiva Industrial (Inovação):</strong> Corporações do porte da <strong>General Electric (GE)</strong> empregam algoritmos para monitorar sensores industriais pesados. A IA antecipa com precisão quando peças cruciais apresentarão desgaste, impedindo interrupções drásticas na linha de produção e minimizando o descarte desnecessário de componentes.</li>
+                <li><strong>Manutenção Preditiva Industrial (Inovação):</strong> Corporações do porte da <strong>General Electric (GE)</strong> empregam algoritmos para monitorar sensores industriais pesados. A IA antecipa com precisão quando peças cruciais apresentarão desgaste, impedindo interrupções drásticas na linha de produção e minimizando o descarte desnecessário de componentes peças.</li>
                 <li><strong>Otimização de Infraestrutura de Transportes:</strong> Empresas de logística integrada como <strong>Amazon</strong> e <strong>DHL</strong> aplicam Machine Learning na automação de estoques e roteirização inteligente de veículos. O trajeto otimizado diminui radicalmente os índices de emissão de carbono por frotas de entrega.</li>
                 <li><strong>Eficiência Energética Digital:</strong> O <strong>Google</strong> utiliza modelos de aprendizado profundo para regular os complexos sistemas de refrigeração de seus próprios Data Centers. O ajuste inteligente baseado em dados gerou uma economia expressiva de 40% nos gastos energéticos dessas estruturas.</li>
             </ul>
@@ -212,7 +203,7 @@
 
         <section id="dicas">
             <h2>Dicas para Iniciar na Área</h2>
-            <p>Para quem deseja trilhar uma carreira de sucesso como Engenheiro de Machine Learning, o planejamento deve focar em três pilares fundamentais:</p>
+            <p>Para quem deseja trilhar uma carreira de sucesso como Engenheiro ou Especialista em Machine Learning, o planejamento deve focar em três pilares fundamentais:</p>
             <ul>
                 <li><strong>Programação e Frameworks:</strong> A linguagem Python é obrigatória para iniciar, acompanhada de frameworks como PyTorch (ideal para iniciantes) e TensorFlow. Linguagens como Rust, C++ e Java entram como diferenciais para sistemas de alta performance, enquanto SQL, R, Scala e Julia dão suporte para o manejo de bancos de dados e cálculos matemáticos complexos.</li>
                 <li><strong>Foco Prático em Modelagem:</strong> Diferente do Cientista de Dados, que atua sob a ótica da ciência e experimentação pura, o Engenheiro de Machine Learning deve focar na entrega comercial, sabendo construir, treinar e avaliar modelos com o objetivo principal de transformá-los em softwares ágeis e otimizados para o usuário final.</li>
@@ -222,25 +213,22 @@
 
         <hr>
 
+        <section id="contatos">
+            <h2>Redes e Contatos</h2>
+            <p>Esta pesquisa foi desenvolvida de forma pessoal para fins acadêmicos. Sinta-se à vontade para acompanhar meus futuros projetos:</p>
+            
+            <div class="links-grupo">
+                <div class="membro-grupo">
+                    <strong>Meu Perfil Acadêmico</strong><br>
+                    <a href="https://github.com/JimNeon" target="_blank">Acessar meu GitHub</a>
+                </div>
+            </div>
+        </section>
+
     </div>
 
-    <script>
-        function verificarSenha() {
-            var senhaDigitada = document.getElementById("campo-senha").value;
-            
-            // Senha padrão configurada para o projeto
-            if (senhaDigitada === "unig2026") { 
-                document.getElementById("trava-seguranca").style.display = "none";
-            } else {
-                document.getElementById("erro-senha").style.display = "block";
-            }
-        }
-
-        // Permite validar a senha pressionando a tecla 'Enter'
-        document.getElementById("campo-senha").addEventListener("keyup", function(event) {
-            if (event.key === "Enter") {
-                verificarSenha();
-            }
+</body>
+</html>
         });
     </script>
 </body>
